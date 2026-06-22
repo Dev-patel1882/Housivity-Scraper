@@ -1,0 +1,196 @@
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Fetching homepage links: https://housivity.com/gandhinagar/buy
+[Scraper] Homepage links captured: 22
+[Scraper] Listing page: https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards found in DOM
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Page advance: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Server] Scrape complete. 30 properties found.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=1
+[Scraper] Starting parallel fetch (homepage links + listing page)...
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Homepage attempt 1 failed: net::ERR_NETWORK_CHANGED at https://housivity.com/gandhinagar/buy
+[Server] Scrape error: net::ERR_NETWORK_CHANGED at https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Homepage attempt 2 failed: Attempted to use detached Frame 'FFB796A4E050E9EEF1553C757A09643C'.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 0 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 0 | Parallel fetch took 11.9s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Done. 60 properties in 19.8s
+[Server] Scrape complete. 60 properties found.
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=1
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 0 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 0 | Parallel fetch took 10.3s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Done. 30 properties in 12.7s
+[Server] Scrape complete. 30 properties found.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=1
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 0 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Server] Scrape error: Navigation timeout of 30000 ms exceeded
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 12.9s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Done. 60 properties in 20.8s
+[Server] Scrape complete. 60 properties found.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=1
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Homepage attempt 1 failed: net::ERR_NETWORK_CHANGED at https://housivity.com/gandhinagar/buy
+[Scraper] Got 0 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 0 | Time so far: 21.7s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Done. 30 properties in 24.2s
+[Server] Scrape complete. 30 properties found.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=1
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Attempt 1 returned 0 links — retrying
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 19.0s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Done. 30 properties in 21.5s
+[Server] Scrape complete. 30 properties found.
+
+🏠 Housivity Scraper running at http://localhost:3000
+
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 7.8s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Done. 60 properties in 15.8s
+[Server] Scrape complete. 60 properties found.
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 7.9s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 0 cards
+[Scraper] Done. 30 properties in 15.8s
+[Server] Scrape complete. 30 properties found.
+[Server] Starting scrape: type=buy, city=gandhinagar, pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 7.4s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Done. 60 properties in 15.4s
+[Server] Scrape complete. 60 properties found.
+[DB] Ready — database: housivity_scraper
+
+🏠 Housivity Scraper → http://localhost:3000
+
+[Server] Scraping — type=buy city=gandhinagar pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Server] Scrape error: net::ERR_NETWORK_CHANGED at https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Server] Scraping — type=buy city=gandhinagar pages=2
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 12.5s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Done. 60 properties in 20.3s
+[DB] 60 new, 0 updated
+[Server] Background image download complete
+[DB] Ready — database: housivity_scraper
+
+🏠 Housivity Scraper → http://localhost:3000
+
+[Server] Scraping — type=buy city=gandhinagar pages=5
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Got 22 links
+[Scraper] Listing page (fast mode): https://housivity.com/properties/buy-flats-in-gandhinagar-for-sale?type=1&serviceType=1&cityId=65a7d58f85420585d40a19a7
+[Scraper] Cards detected
+[Scraper] Homepage links: 22 | Time so far: 7.5s
+[Scraper] Scraping page 1...
+[Scraper] Page 1: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 2...
+[Scraper] Page 2: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 3...
+[Scraper] Page 3: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 4...
+[Scraper] Page 4: 30 cards
+[Scraper] Pagination: next
+[Scraper] Scraping page 5...
+[Scraper] Page 5: 30 cards
+[Scraper] Done. 150 properties in 31.6s
+[DB] 90 new, 60 updated
+[Server] Background image download complete
+[Server] Scraping — type=buy city=gandhinagar pages=5
+[Scraper] Homepage links (fast mode): https://housivity.com/gandhinagar/buy
+[Scraper] Homepage attempt 1 failed: net::ERR_NETWORK_CHANGED at https://housivity.com/gandhinagar/buy
+[Scraper] Homepage attempt 2 failed: net::ERR_NETWORK_CHANGED at https://housivity.com/gandhinagar/buy
+[Scraper] Could not get homepage links — continuing without
